@@ -1,2 +1,27 @@
+# Dependencies
 node_modules/
+npm-debug.log*
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
 cypress.env.prod.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+dist/
+build/
