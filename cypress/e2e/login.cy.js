@@ -1,6 +1,6 @@
 /// <reference types="cypress" />
 
-describe('Login no hub de leitura', () => {
+describe("Funcionalidade: Autenticação de Usuários", () => {
 
   beforeEach(() => {
     cy.visit('login.html')
