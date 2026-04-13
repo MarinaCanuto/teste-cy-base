@@ -1,42 +1,41 @@
-# Projeto Base - Cypress
+# 🧪 Testes Automatizados com Cypress
 
-Este é um projeto base para testes automatizados utilizando o **Cypress**.
+## 📌 Objetivo
+Este projeto tem como objetivo automatizar testes end-to-end utilizando Cypress, simulando o comportamento real do usuário em uma aplicação web.
 
-## 🧩 Pré-requisitos
+O foco é garantir a qualidade das funcionalidades principais, validando cenários críticos como autenticação, navegação e comportamento esperado do usuário.
 
-Antes de começar, certifique-se de ter instalado:
+---
 
-- [Node.js](https://nodejs.org/) (recomenda-se a versão **LTS**)
-- [Git](https://git-scm.com/)
+## 🧪 Cenários testados
 
-## 🚀 Passos para rodar o projeto
+- ✅ Login com credenciais válidas  
+- ❌ Login com credenciais inválidas  
+- ⚠️ Validação de campos obrigatórios  
 
-### 1. Clonar o repositório
+---
+
+## 🚀 Tecnologias utilizadas
+
+- Cypress  
+- JavaScript  
+- Node.js  
+
+---
+
+## ⚙️ Pré-requisitos
+
+Antes de começar, você precisa ter instalado:
+
+- Node.js (versão 14 ou superior)  
+- npm ou yarn  
+
+---
+
+## ▶️ Como executar o projeto
 
 ```bash
-git clone https://github.com/EBAC-QE/teste-cy-base.git
-```
-
-### 2. Entrar na pasta do projeto
-
-```bash
-cd teste-cy-base
-```
-
-### 3. Instalar as dependências
-
-```bash
+git clone https://github.com/MarinaCanuto/cypress-e2e-tests.git
+cd cypress-e2e-tests
 npm install
-```
-
-### 4. Rodar o Cypress (modo interativo)
-
-```bash
 npx cypress open
-```
-
-### 5. Rodar os testes (modo headless)
-
-```bash
-npx cypress run
-```
